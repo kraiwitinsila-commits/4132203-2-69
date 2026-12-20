@@ -1,0 +1,7 @@
+services:
+  nginx:
+    image: nginx:latest
+    ports:
+      - "8800:80"
+    volumes:
+      - ./html:/usr/share/nginx/html

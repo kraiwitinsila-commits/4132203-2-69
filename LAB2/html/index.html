@@ -1,0 +1,23 @@
+<html>
+    <head>
+        <script type="text/javascript">
+            let num1 = document.getElementById("num1");
+            let num2 = document.getElementById("num2");
+
+            function add() {
+                let result = parseInt(num1.value) + parseInt(num2.value);
+                document.getElementById("result").innerHTML = result;
+            }
+        </script>
+    </head>
+    <boby>
+        <input id ="num1">+<input id ="num2"> <br> 
+        <div id="result"></div>
+        <button onclick="add()">Calculate</button>
+        <button id="btnAdd">Add</button>
+    </boby>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+
+    <script type="text/javascript" src="script.js"></script>
+
+</html>
